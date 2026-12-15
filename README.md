@@ -7,4 +7,4 @@ Waitlist site for Rembit, in Portuguese, Spanish and English. Plain HTML, hosted
 - `assets/`: logo and icons.
 - `CNAME`: the custom domain (getrembit.com).
 
-Before sharing: replace `TALLY_ID_PT`, `TALLY_ID_ES`, `TALLY_ID_EN` in `index.html` with the Tally form IDs, and `EMAIL_DE_CONTACTO` in the three privacy pages with the contact email.
+Tally forms: PT `Z9dqBB`, ES `Arl1V0`, EN `bZl0Vo` (in `index.html`, `TALLY`). Contact: general@getrembit.com.
