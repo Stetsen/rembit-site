@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rembit · Tira a casa da cabeça</title>
+<meta name="description" content="O Rembit lembra-se por vocês os dois: o que há para fazer, os planos, as contas e o que falta em casa.">
+<meta name="theme-color" content="#4F6B3A">
+<link rel="icon" href="assets/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://getrembit.com/">
+<meta property="og:title" content="Rembit · Tira a casa da cabeça">
+<meta property="og:description" content="O Rembit lembra-se por vocês os dois: o que há para fazer, os planos, as contas e o que falta em casa.">
+<meta property="og:image" content="https://getrembit.com/assets/icon-512.png">
+<meta property="og:url" content="https://getrembit.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF6EE;--ink:#2E2420;--mute:#6B5F58;--deep:#4F6B3A;--brand:#7A9A5B;--butter:#E9C46A;--lilac:#9C8CC9;--clay:#C8694B;--soft:#F1EBDF;--line:#E7DFD1;--late:#B42E25}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+a{color:var(--deep);font-weight:600}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+header img{height:44px;width:auto;display:block}
+.lang{display:flex;gap:4px;background:var(--soft);border-radius:12px;padding:4px}
+.lang button{border:0;background:transparent;font:700 14px Figtree,sans-serif;color:var(--mute);min-width:44px;min-height:40px;border-radius:9px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:36px 0 56px}
+.hero .copy{flex:1 1 420px;min-width:0}
+h1{font:400 clamp(40px,6.4vw,66px)/1.04 Caprasimo,Georgia,serif;margin:0 0 18px}
+.lead{font-size:20px;margin:0 0 28px;max-width:30em}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;border:0;border-radius:16px;padding:0 28px;background:var(--deep);color:var(--cream);font:700 18px Figtree,sans-serif;cursor:pointer;text-decoration:none}
+.cta:hover{background:#435c31}
+.fine{font-size:14px;color:var(--mute);margin:14px 0 0}
+/* hub */
+.phone{flex:0 1 360px;margin:0 auto;background:var(--cream);border-radius:30px;border:8px solid var(--ink);overflow:hidden;box-shadow:0 24px 60px rgba(46,36,32,.18)}
+.phone .top{background:var(--deep);color:var(--cream);padding:18px 18px 14px}
+.phone .top small{font-weight:700;font-size:11px;letter-spacing:.06em;opacity:.9}
+.phone .top b{display:block;font:400 28px/1.1 Caprasimo,Georgia,serif}
+.cards{padding:10px;display:flex;flex-direction:column;gap:8px}
+.card{background:#fff;border-radius:14px;padding:11px 12px}
+.card h3{font:400 15px/1.2 Caprasimo,Georgia,serif;margin:0 0 6px}
+.li{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.3;padding:3px 0}
+.li .r{margin-left:auto;color:var(--mute);font-size:12px;white-space:nowrap}
+.ring{width:16px;height:16px;border-radius:50%;border:2px solid var(--deep);flex:none}
+.ring.late{border-color:var(--late)}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.big{font-weight:700;font-size:16px;display:flex;align-items:center;gap:6px}
+.sub{font-size:12px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips span{background:var(--soft);border-radius:999px;padding:3px 8px;font-size:12px;font-weight:600}
+.toast{margin:2px 10px 12px;background:var(--ink);color:var(--cream);border-radius:14px;padding:10px 12px;font-size:12.5px;line-height:1.35}
+.toast b{display:block;font-size:13px}
+/* areas */
+.areas{padding:8px 0 24px}
+.areas h2,.remind h2{font:400 clamp(28px,3.6vw,38px)/1.15 Caprasimo,Georgia,serif;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.area{background:#fff;border-radius:20px;padding:20px}
+.area .sticky{width:32px;height:32px;border-radius:4px}
+.area h3{font:400 20px/1.2 Caprasimo,Georgia,serif;margin:12px 0 6px}
+.area p{margin:0;color:var(--mute);font-size:15.5px}
+.remind{margin:44px 0 64px;background:var(--deep);color:var(--cream);border-radius:28px;padding:36px clamp(22px,4vw,48px);display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.remind h2{margin:0 0 10px}
+.remind p{margin:0;max-width:34em;font-size:17px}
+.remind .copy{flex:1 1 380px}
+.remind .cta{background:var(--butter);color:var(--ink)}
+.remind .cta:hover{background:#dcb75c}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="assets/logo.png" alt="Rembit" width="840" height="326">
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="copy">
+      <h1 data-t="h1">Tira a casa da cabeça.</h1>
+      <p class="lead" data-t="lead">O Rembit lembra-se por vocês os dois: o que há para fazer, os planos, as contas e o que falta em casa.</p>
+      <a class="cta" href="#" data-cta data-t="cta">Quero experimentar</a>
+      <p class="fine" data-t="fine">Primeiro para Android. Grátis durante o teste.</p>
+    </div>
+
+    <div class="phone" aria-hidden="true">
+      <div class="top"><small data-t="hHouse">A NOSSA CASA</small><b data-t="hToday">Hoje</b></div>
+      <div class="cards">
+        <div class="card">
+          <h3 data-t="cEv">Hoje há…</h3>
+          <div class="li"><span class="dot" style="background:var(--butter)"></span><span data-t="e1">Luis · Ginásio</span><span class="r">7:00</span></div>
+          <div class="li"><span class="dot" style="background:var(--clay)"></span><span data-t="e2">Os dois · Jantar fora</span><span class="r">21:00</span></div>
+        </div>
+        <div class="card">
+          <h3 data-t="cTask">Tarefas</h3>
+          <div class="li"><span class="ring late"></span><span data-t="t1">Regar as plantas</span><span class="r" style="color:var(--late)" data-t="t1r">há 2 dias</span></div>
+          <div class="li"><span class="ring"></span><span data-t="t2">Pôr a roupa a lavar</span><span class="r" data-t="t2r">Manhã</span></div>
+          <div class="li"><span class="ring"></span><span data-t="t3">Levar o lixo</span><span class="r" data-t="t3r">Noite</span></div>
+        </div>
+        <div class="duo">
+          <div class="card"><h3 data-t="cPay">Paga o que deves</h3><div class="big"><span class="dot" style="background:var(--lilac)"></span><span data-t="payWho">Sofia</span></div><div class="sub" data-t="paySub">deve 23,40 €</div></div>
+          <div class="card"><h3 data-t="cBuy">Faz falta</h3><div class="chips"><span data-t="b1">Leite</span><span data-t="b2">Pão</span><span data-t="b3">Detergente</span></div></div>
+        </div>
+        <div class="card">
+          <h3 data-t="cSoon">Vem aí</h3>
+          <div class="li"><span data-t="s1">Seguro do carro</span><span class="r" data-t="s1r">3 jan</span></div>
+        </div>
+      </div>
+      <div class="toast"><b data-t="nT">Bom dia</b><span data-t="nB">Hoje: «Pôr a roupa a lavar» e «Levar o lixo».</span></div>
+    </div>
+  </section>
+
+  <section class="areas" aria-labelledby="aT">
+    <h2 id="aT" data-t="aT">Tudo o que a casa pede, num só sítio.</h2>
+    <div class="grid">
+      <div class="area"><div class="sticky" style="background:var(--brand)"></div><h3 data-t="a1t">O que há para fazer</h3><p data-t="a1">Viste o cesto cheio? Adiciona em dois segundos. O outro vê logo.</p></div>
+      <div class="area"><div class="sticky" style="background:var(--butter)"></div><h3 data-t="a2t">O que acontece hoje</h3><p data-t="a2">Ginásio, escritório, um jantar a dois. Os planos de cada um e os dos dois, à vista.</p></div>
+      <div class="area"><div class="sticky" style="background:var(--lilac)"></div><h3 data-t="a3t">Quem paga a seguir</h3><p data-t="a3">Cada um aponta o que pagou. O Rembit faz as contas.</p></div>
+      <div class="area"><div class="sticky" style="background:var(--clay)"></div><h3 data-t="a4t">O que falta</h3><p data-t="a4">Acabou o leite? Fica na lista de quem passar pelo supermercado.</p></div>
+      <div class="area"><div class="sticky" style="background:var(--deep)"></div><h3 data-t="a5t">O que está a chegar</h3><p data-t="a5">Seguros, revisões, renovações. Avisamos antes de ser tarde.</p></div>
+    </div>
+  </section>
+
+  <section class="remind" aria-labelledby="rT">
+    <div class="copy">
+      <h2 id="rT" data-t="rT">Avisos ao teu ritmo.</h2>
+      <p data-t="r">Há quem precise de um empurrão a cada hora e quem prefira só os avisos essenciais do dia, sem stress. Cada um escolhe o seu e recebe só o que é seu.</p>
+    </div>
+    <a class="cta" href="#" data-cta data-t="cta2">Entrar na lista</a>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>© Rembit</span>
+  <a href="privacy-pt.html" data-priv data-t="privacy">Nota de privacidade</a>
+</div></footer>
+
+<script async src="https://tally.so/widgets/embed.js"></script>
+<script>
+// IDs dos formulários Tally (um por idioma). Substituir pelos IDs reais: tally.so/r/<ID>
+const TALLY={pt:'TALLY_ID_PT',es:'TALLY_ID_ES',en:'TALLY_ID_EN'};
+const T={
+pt:{_lang:'pt-PT',_title:'Rembit · Tira a casa da cabeça',
+ h1:'Tira a casa da cabeça.',
+ lead:'O Rembit lembra-se por vocês os dois: o que há para fazer, os planos, as contas e o que falta em casa.',
+ cta:'Quero experimentar',cta2:'Entrar na lista',fine:'Primeiro para Android. Grátis durante o teste.',
+ hHouse:'A NOSSA CASA',hToday:'Hoje',cEv:'Hoje há…',e1:'Luis · Ginásio',e2:'Os dois · Jantar fora',
+ cTask:'Tarefas',t1:'Regar as plantas',t1r:'há 2 dias',t2:'Pôr a roupa a lavar',t2r:'Manhã',t3:'Levar o lixo',t3r:'Noite',
+ cPay:'Paga o que deves',payWho:'Sofia',paySub:'deve 23,40 €',cBuy:'Faz falta',b1:'Leite',b2:'Pão',b3:'Detergente',
+ cSoon:'Vem aí',s1:'Seguro do carro',s1r:'3 jan',nT:'Bom dia',nB:'Hoje: «Pôr a roupa a lavar» e «Levar o lixo».',
+ aT:'Tudo o que a casa pede, num só sítio.',
+ a1t:'O que há para fazer',a1:'Viste o cesto cheio? Adiciona em dois segundos. O outro vê logo.',
+ a2t:'O que acontece hoje',a2:'Ginásio, escritório, um jantar a dois. Os planos de cada um e os dos dois, à vista.',
+ a3t:'Quem paga a seguir',a3:'Cada um aponta o que pagou. O Rembit faz as contas.',
+ a4t:'O que falta',a4:'Acabou o leite? Fica na lista de quem passar pelo supermercado.',
+ a5t:'O que está a chegar',a5:'Seguros, revisões, renovações. Avisamos antes de ser tarde.',
+ rT:'Avisos ao teu ritmo.',
+ r:'Há quem precise de um empurrão a cada hora e quem prefira só os avisos essenciais do dia, sem stress. Cada um escolhe o seu e recebe só o que é seu.',
+ privacy:'Nota de privacidade'},
+es:{_lang:'es-ES',_title:'Rembit · Sácate la casa de la cabeza',
+ h1:'Sácate la casa de la cabeza.',
+ lead:'Rembit se acuerda por los dos: lo que hay que hacer, los planes, las cuentas y lo que falta en casa.',
+ cta:'Quiero probarla',cta2:'Apuntarme',fine:'Primero para Android. Gratis durante la prueba.',
+ hHouse:'NUESTRA CASA',hToday:'Hoy',cEv:'Hoy hay…',e1:'Luis · Gimnasio',e2:'Los dos · Cena fuera',
+ cTask:'Tareas',t1:'Regar las plantas',t1r:'hace 2 días',t2:'Poner la lavadora',t2r:'Mañana',t3:'Bajar la basura',t3r:'Noche',
+ cPay:'Paga lo que debes',payWho:'Sofía',paySub:'debe 23,40 €',cBuy:'Hace falta',b1:'Leche',b2:'Pan',b3:'Detergente',
+ cSoon:'Se acerca',s1:'Seguro del coche',s1r:'3 ene',nT:'Buenos días',nB:'Hoy: «Poner la lavadora» y «Bajar la basura».',
+ aT:'Todo lo de casa, en un solo sitio.',
+ a1t:'Lo que hay que hacer',a1:'¿Has visto el cesto lleno? Apúntalo en dos segundos. El otro lo ve al momento.',
+ a2t:'Lo que pasa hoy',a2:'Gimnasio, oficina, una cena para dos. Los planes de cada uno y los de los dos, a la vista.',
+ a3t:'Quién paga la próxima',a3:'Cada uno apunta lo que ha pagado. Rembit hace las cuentas.',
+ a4t:'Lo que falta',a4:'¿Se acabó la leche? Queda en la lista de quien pase por el súper.',
+ a5t:'Lo que se acerca',a5:'Seguros, revisiones, renovaciones. Os avisamos antes de que sea tarde.',
+ rT:'Avisos a tu ritmo.',
+ r:'Hay quien necesita un empujón cada hora y quien prefiere solo los avisos justos del día, sin agobios. Cada uno elige el suyo y recibe solo lo suyo.',
+ privacy:'Nota de privacidad'},
+en:{_lang:'en',_title:'Rembit · Stop carrying the house in your head',
+ h1:'Stop carrying the house in your head.',
+ lead:'Rembit remembers for both of you: what needs doing, your plans, who owes what and what’s running out.',
+ cta:'I want to try it',cta2:'Join the list',fine:'Android first. Free during the beta.',
+ hHouse:'OUR HOME',hToday:'Today',cEv:'Today…',e1:'Luis · Gym',e2:'Both · Dinner out',
+ cTask:'Tasks',t1:'Water the plants',t1r:'2 days late',t2:'Start the laundry',t2r:'Morning',t3:'Take out the bins',t3r:'Night',
+ cPay:'Pay what you owe',payWho:'Sofia',paySub:'owes €23.40',cBuy:'Running low',b1:'Milk',b2:'Bread',b3:'Detergent',
+ cSoon:'Coming up',s1:'Car insurance',s1r:'3 Jan',nT:'Good morning',nB:'Today: “Start the laundry” and “Take out the bins”.',
+ aT:'Everything your home needs, in one place.',
+ a1t:'What needs doing',a1:'Laundry basket full? Add it in two seconds. The other sees it straight away.',
+ a2t:'What’s on today',a2:'Gym, office, dinner for two. Your own plans and your shared ones, at a glance.',
+ a3t:'Who pays next',a3:'Each of you logs what you paid. Rembit does the maths.',
+ a4t:'What’s running out',a4:'Out of milk? It goes on the list for whoever passes the shop.',
+ a5t:'What’s coming up',a5:'Insurance, check-ups, renewals. We remind you before it’s too late.',
+ rT:'Reminders at your pace.',
+ r:'Some people need a nudge every hour, others just the key reminders of the day, without the stress. Each of you picks your own and only gets what’s yours.',
+ privacy:'Privacy note'}
+};
+const $=s=>document.querySelector(s);
+let lang='pt';
+function pick(){
+  const q=new URLSearchParams(location.search).get('lang');
+  if(T[q])return q;
+  try{const s=localStorage.getItem('rembit-lang');if(T[s])return s}catch(e){}
+  const n=(navigator.language||'pt').slice(0,2).toLowerCase();
+  return T[n]?n:'en';
+}
+function apply(l){
+  lang=l;const t=T[l];
+  document.documentElement.lang=t._lang;document.title=t._title;
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t[el.dataset.t]});
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  document.querySelectorAll('[data-cta]').forEach(a=>a.href='https://tally.so/r/'+TALLY[l]+'?lang='+l);
+  document.querySelectorAll('[data-priv]').forEach(a=>a.href='privacy-'+l+'.html');
+  try{localStorage.setItem('rembit-lang',l)}catch(e){}
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>apply(b.dataset.lang));
+// Abre o formulário por cima da página; sem o script do Tally, segue o link normal.
+document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',e=>{
+  if(window.Tally&&!TALLY[lang].startsWith('TALLY_')){e.preventDefault();Tally.openPopup(TALLY[lang],{layout:'modal',width:520,hiddenFields:{lang}})}
+}));
+apply(pick());
+</script>
+</body>
+</html>
